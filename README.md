@@ -1,7 +1,8 @@
-#  Sistema Contable — Hotel Los Pinos  v2.0
+#  Sistema Contable — Hotel El Zompopo
 
 Sistema de contabilidad hotelera con interfaz gráfica Tkinter.
-DIAZ MEJIA, JEREMY FERNANDO			DM25019
+
+DIAZ MEJIA, JEREMY FERNANDO			    DM25019
 HERRERA DÍAZ, JAVIER ANTONIO			HD25004
 RAMIREZ PLATERO, EDISON VLADIMIR		RP25039
 VASQUEZ CORVERA, WALTER IVAN			VC25012
@@ -9,7 +10,7 @@ VASQUEZ CORVERA, WALTER IVAN			VC25012
 ##  Cómo ejecutar
 
 ```bash
-python3 main.py
+python main.py
 ```
 Requiere Python 3.x con Tkinter (incluido en la instalación estándar).
 
