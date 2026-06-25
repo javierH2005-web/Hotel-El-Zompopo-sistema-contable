@@ -1,24 +1,19 @@
-# 🏨 Sistema Contable — Hotel Los Pinos  v2.0
+#  Sistema Contable — Hotel Los Pinos  v2.0
 
 Sistema de contabilidad hotelera con interfaz gráfica Tkinter.
+DIAZ MEJIA, JEREMY FERNANDO			DM25019
+HERRERA DÍAZ, JAVIER ANTONIO			HD25004
+RAMIREZ PLATERO, EDISON VLADIMIR		RP25039
+VASQUEZ CORVERA, WALTER IVAN			VC25012
 
-## ✨ Novedades v2.0
-
-- **🔒 Asientos de Cierre Automáticos** — Vista previa + ejecución con 1 clic
-- **📐 Razones Financieras** — Liquidez, Solvencia, Rentabilidad y Actividad
-- **📏 Análisis Vertical** — % de cada cuenta respecto al total del estado
-- **📈 Análisis Horizontal** — Variación entre dos períodos
-- **🖱️ Scrollbar mejorado** — Rueda del ratón en todos los listados
-
-## 🚀 Cómo ejecutar
+##  Cómo ejecutar
 
 ```bash
 python3 main.py
 ```
-
 Requiere Python 3.x con Tkinter (incluido en la instalación estándar).
 
-## 📂 Estructura
+##  Estructura
 
 ```
 Hotel-sistema-contable-V2.0/
@@ -30,7 +25,7 @@ Hotel-sistema-contable-V2.0/
 └── README.md
 ```
 
-## 📋 Módulos del menú
+##  Módulos del menú
 
 | Módulo | Descripción |
 |--------|-------------|
@@ -45,7 +40,7 @@ Hotel-sistema-contable-V2.0/
 | **Análisis Vertical** | Estructura % con barras visuales |
 | **Análisis Horizontal** | Variación entre períodos con tendencia |
 
-## 🔢 Razones Financieras incluidas
+##  Razones Financieras incluidas
 
 ### Liquidez
 - Razón Corriente
