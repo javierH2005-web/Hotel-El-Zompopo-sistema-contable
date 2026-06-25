@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "fecha": "2026-01-02",
+    "descripcion": "Aportación inicial de capital en efectivo",
+    "partidas": [
+      {
+        "codigo": "1101",
+        "debe": 15000.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "3101",
+        "debe": 0.0,
+        "haber": 15000.0
+      }
+    ],
+    "total_debe": 15000.0,
+    "total_haber": 15000.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 2,
+    "fecha": "2026-01-05",
+    "descripcion": "Depósito en cuenta bancaria",
+    "partidas": [
+      {
+        "codigo": "1102",
+        "debe": 8000.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1101",
+        "debe": 0.0,
+        "haber": 8000.0
+      }
+    ],
+    "total_debe": 8000.0,
+    "total_haber": 8000.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 3,
+    "fecha": "2026-01-08",
+    "descripcion": "Compra de suministros para habitaciones (con IVA 13%)",
+    "partidas": [
+      {
+        "codigo": "1105",
+        "debe": 1000.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1106",
+        "debe": 130.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "2101",
+        "debe": 0.0,
+        "haber": 1130.0
+      }
+    ],
+    "total_debe": 1130.0,
+    "total_haber": 1130.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 4,
+    "fecha": "2026-01-10",
+    "descripcion": "Ingresos por hospedaje — semana 1 (con IVA)",
+    "partidas": [
+      {
+        "codigo": "1101",
+        "debe": 4520.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "4101",
+        "debe": 0.0,
+        "haber": 4000.0
+      },
+      {
+        "codigo": "2104",
+        "debe": 0.0,
+        "haber": 520.0
+      }
+    ],
+    "total_debe": 4520.0,
+    "total_haber": 4520.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 5,
+    "fecha": "2026-01-12",
+    "descripcion": "Ingresos por restaurante (con IVA)",
+    "partidas": [
+      {
+        "codigo": "1101",
+        "debe": 904.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "4102",
+        "debe": 0.0,
+        "haber": 800.0
+      },
+      {
+        "codigo": "2104",
+        "debe": 0.0,
+        "haber": 104.0
+      }
+    ],
+    "total_debe": 904.0,
+    "total_haber": 904.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 6,
+    "fecha": "2026-01-14",
+    "descripcion": "Costo de restaurante (insumos utilizados)",
+    "partidas": [
+      {
+        "codigo": "5101",
+        "debe": 350.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1105",
+        "debe": 0.0,
+        "haber": 350.0
+      }
+    ],
+    "total_debe": 350.0,
+    "total_haber": 350.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 7,
+    "fecha": "2026-01-15",
+    "descripcion": "Pago de sueldos al personal",
+    "partidas": [
+      {
+        "codigo": "6101",
+        "debe": 2500.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1102",
+        "debe": 0.0,
+        "haber": 2500.0
+      }
+    ],
+    "total_debe": 2500.0,
+    "total_haber": 2500.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 8,
+    "fecha": "2026-01-18",
+    "descripcion": "Pago de energía eléctrica",
+    "partidas": [
+      {
+        "codigo": "6102",
+        "debe": 400.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1106",
+        "debe": 52.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1101",
+        "debe": 0.0,
+        "haber": 452.0
+      }
+    ],
+    "total_debe": 452.0,
+    "total_haber": 452.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 9,
+    "fecha": "2026-01-18",
+    "descripcion": "Pago de servicio de agua",
+    "partidas": [
+      {
+        "codigo": "6103",
+        "debe": 120.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1101",
+        "debe": 0.0,
+        "haber": 120.0
+      }
+    ],
+    "total_debe": 120.0,
+    "total_haber": 120.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 10,
+    "fecha": "2026-01-19",
+    "descripcion": "Pago de internet",
+    "partidas": [
+      {
+        "codigo": "6104",
+        "debe": 60.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1101",
+        "debe": 0.0,
+        "haber": 60.0
+      }
+    ],
+    "total_debe": 60.0,
+    "total_haber": 60.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 11,
+    "fecha": "2026-01-20",
+    "descripcion": "Ingresos por evento corporativo (con IVA)",
+    "partidas": [
+      {
+        "codigo": "1102",
+        "debe": 5650.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "4104",
+        "debe": 0.0,
+        "haber": 5000.0
+      },
+      {
+        "codigo": "2104",
+        "debe": 0.0,
+        "haber": 650.0
+      }
+    ],
+    "total_debe": 5650.0,
+    "total_haber": 5650.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 12,
+    "fecha": "2026-01-22",
+    "descripcion": "Servicio de limpieza subcontratado",
+    "partidas": [
+      {
+        "codigo": "6201",
+        "debe": 200.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "2101",
+        "debe": 0.0,
+        "haber": 200.0
+      }
+    ],
+    "total_debe": 200.0,
+    "total_haber": 200.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 13,
+    "fecha": "2026-01-24",
+    "descripcion": "Ingresos por lavandería",
+    "partidas": [
+      {
+        "codigo": "1101",
+        "debe": 339.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "4103",
+        "debe": 0.0,
+        "haber": 300.0
+      },
+      {
+        "codigo": "2104",
+        "debe": 0.0,
+        "haber": 39.0
+      }
+    ],
+    "total_debe": 339.0,
+    "total_haber": 339.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 14,
+    "fecha": "2026-01-24",
+    "descripcion": "Costo de lavandería (productos e insumos)",
+    "partidas": [
+      {
+        "codigo": "5102",
+        "debe": 80.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1105",
+        "debe": 0.0,
+        "haber": 80.0
+      }
+    ],
+    "total_debe": 80.0,
+    "total_haber": 80.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 15,
+    "fecha": "2026-01-25",
+    "descripcion": "Gasto de publicidad en redes sociales",
+    "partidas": [
+      {
+        "codigo": "6204",
+        "debe": 150.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "1102",
+        "debe": 0.0,
+        "haber": 150.0
+      }
+    ],
+    "total_debe": 150.0,
+    "total_haber": 150.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  },
+  {
+    "id": 16,
+    "fecha": "2026-01-28",
+    "descripcion": "Préstamo bancario recibido",
+    "partidas": [
+      {
+        "codigo": "1102",
+        "debe": 10000.0,
+        "haber": 0.0
+      },
+      {
+        "codigo": "2201",
+        "debe": 0.0,
+        "haber": 10000.0
+      }
+    ],
+    "total_debe": 10000.0,
+    "total_haber": 10000.0,
+    "registrado_en": "2026-06-24 21:31:05"
+  }
+]
